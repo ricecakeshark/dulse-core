@@ -1,9 +1,9 @@
-module dulse.input.state.gamepad;
+module dulse_core.input.state.gamepad;
 
-import dulse.input.device.gamepad;
-import dulse.input.event.event;
-import dulse.input.event.gamepad;
-import dulse.math.linalg.vector;
+import dulse_core.input.device.gamepad;
+import dulse_core.input.event.event;
+import dulse_core.input.event.gamepad;
+import dulse_core.math.linalg.vector;
 
 struct GamepadState
 {

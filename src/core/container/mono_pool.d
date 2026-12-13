@@ -1,6 +1,6 @@
-module dulse.core.container.mono_pool;
+module dulse_core.core.container.mono_pool;
 
-//import dulse.core.container.pool;
+//import dulse_core.core.container.pool;
 import std.array : array;
 import std.algorithm : all, any, canFind, filter;
 

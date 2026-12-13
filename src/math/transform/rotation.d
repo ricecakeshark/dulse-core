@@ -1,6 +1,6 @@
-module dulse.math.transform.rotation;
+module dulse_core.math.transform.rotation;
 
-import dulse.math.linalg;
+import dulse_core.math.linalg;
 import std.math;
 
 /+Matrix!(Size + (Homogeneous ? 1 : 0), Size + (Homogeneous ? 1 : 0), Type) matrix_rotate(

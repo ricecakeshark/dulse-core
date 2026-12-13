@@ -1,8 +1,8 @@
-module dulse.input.state.keyboard;
+module dulse_core.input.state.keyboard;
 
-import dulse.input.device.keyboard;
-import dulse.input.event.event;
-import dulse.input.event.keyboard;
+import dulse_core.input.device.keyboard;
+import dulse_core.input.event.event;
+import dulse_core.input.event.keyboard;
 import core.time : MonoTime;
 
 struct KeyboardState

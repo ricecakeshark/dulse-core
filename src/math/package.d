@@ -1,6 +1,6 @@
-module dulse.math;
+module dulse_core.math;
 
-public import dulse.math.geometry;
-public import dulse.math.group;
-public import dulse.math.linalg;
-public import dulse.math.transform;
+public import dulse_core.math.geometry;
+public import dulse_core.math.group;
+public import dulse_core.math.linalg;
+public import dulse_core.math.transform;

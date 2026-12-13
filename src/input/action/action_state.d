@@ -1,6 +1,6 @@
-module dulse.input.action.action_state;
+module dulse_core.input.action.action_state;
 
-import dulse.input.state.input;
+import dulse_core.input.state.input;
 
 struct ActionState(State)
 {

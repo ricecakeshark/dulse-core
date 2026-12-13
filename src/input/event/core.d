@@ -1,4 +1,4 @@
-module dulse.input.event.core;
+module dulse_core.input.event.core;
 
 struct QuitEvent
 {

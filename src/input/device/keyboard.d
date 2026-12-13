@@ -1,4 +1,4 @@
-module dulse.input.device.keyboard;
+module dulse_core.input.device.keyboard;
 
 enum Scancode
 {

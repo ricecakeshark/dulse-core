@@ -1,6 +1,6 @@
-module dulse.core.data.color;
+module dulse_core.core.data.color;
 
-import dulse.math.linalg;
+import dulse_core.math.linalg;
 
 import std.array : staticArray;
 import std.math : isNaN;

@@ -1,8 +1,8 @@
-module dulse.subsystem.subsystem;
+module dulse_core.subsystem.subsystem;
 
-import dulse.core;
-public import dulse.core : Core;
-import dulse.subsystem;
+import dulse_core.core;
+public import dulse_core.core : Core;
+import dulse_core.subsystem;
 
 class SubsystemPool
 {

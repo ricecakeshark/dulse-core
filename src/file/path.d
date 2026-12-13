@@ -1,4 +1,4 @@
-module dulse.file.path;
+module dulse_core.file.path;
 
 import std.array : split;
 import std.file : isDir, isFile;

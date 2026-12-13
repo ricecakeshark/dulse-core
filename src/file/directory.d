@@ -1,6 +1,6 @@
-module dulse.file.directory;
+module dulse_core.file.directory;
 
-import dulse.file;
+import dulse_core.file;
 import std.file;
 import std.path : isValidPath;
 import std.datetime : SysTime;

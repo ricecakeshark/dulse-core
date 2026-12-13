@@ -1,7 +1,7 @@
-module dulse.physics.resolve_collision;
+module dulse_core.physics.resolve_collision;
 
-import dulse.math;
-import dulse.physics;
+import dulse_core.math;
+import dulse_core.physics;
 import std.algorithm;
 import std.math : isNaN;
 

@@ -1,4 +1,4 @@
-module dulse.core.container.interfaced_table;
+module dulse_core.core.container.interfaced_table;
 
 import std.array : array;
 import std.algorithm : any, count, filter, joiner, std_remove = remove;

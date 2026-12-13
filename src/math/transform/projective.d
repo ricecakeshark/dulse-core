@@ -1,7 +1,7 @@
-module dulse.math.transform.projective;
+module dulse_core.math.transform.projective;
 
-import dulse.math.linalg;
-import dulse.math.transform;
+import dulse_core.math.linalg;
+import dulse_core.math.transform;
 import std.math;
 
 Matrix!(4, 4) transform()

@@ -1,4 +1,4 @@
-module dulse.core.container.index_pool;
+module dulse_core.core.container.index_pool;
 
 import std.algorithm : any,canFind, count, remove, map, SwapStrategy;
 import std.array : array;

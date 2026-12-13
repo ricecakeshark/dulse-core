@@ -1,4 +1,4 @@
-module dulse.math.geometry.rectangle;
+module dulse_core.math.geometry.rectangle;
 
 struct Rect
 {

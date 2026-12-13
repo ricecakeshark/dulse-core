@@ -1,6 +1,6 @@
-module dulse.core.container.typed_table;
+module dulse_core.core.container.typed_table;
 
-import dulse.core.meta;
+import dulse_core.core.meta;
 import std.array : array;
 import std.algorithm : canFind, count, equal, filter, range_remove = remove, SwapStrategy;
 import std.traits : ReturnType, TemplateArgsOf, Unqual;

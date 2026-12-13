@@ -1,6 +1,6 @@
-module dulse.audio.audio_source;
+module dulse_core.audio.audio_source;
 
-import dulse.audio;
+import dulse_core.audio;
 import std.datetime;
 
 interface AudioSource

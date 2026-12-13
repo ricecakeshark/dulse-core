@@ -1,6 +1,6 @@
-module dulse.math.algebra.monomial;
+module dulse_core.math.algebra.monomial;
 
-import dulse.math.algebra;
+import dulse_core.math.algebra;
 import std.math : cmp, isClose;
 import std.algorithm : sort, SwapStrategy;
 import std.array : Appender, appender;
@@ -78,7 +78,7 @@ struct Monomial(Type)
 
 	ref typeof(this) normalize()
 	{
-		this.power_list.sort!((a, b) => dulse.math.algebra.power.compare(a, b) > 0);
+		this.power_list.sort!((a, b) => dulse_core.math.algebra.power.compare(a, b) > 0);
 		return this;
 	}
 

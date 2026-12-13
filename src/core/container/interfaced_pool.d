@@ -1,6 +1,6 @@
-module dulse.core.container.interfaced_pool;
+module dulse_core.core.container.interfaced_pool;
 
-import dulse.core.container.pool;
+import dulse_core.core.container.pool;
 import std.array : array;
 import std.algorithm : any, count, filter, map;
 import std.meta : anySatisfy;

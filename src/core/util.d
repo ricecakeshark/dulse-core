@@ -1,4 +1,4 @@
-module dulse.core.util;
+module dulse_core.core.util;
 
 import std.stdio : writeln;
 

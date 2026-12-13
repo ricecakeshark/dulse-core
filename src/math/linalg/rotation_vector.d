@@ -1,6 +1,6 @@
-module dulse.math.linalg.rotation_vector;
+module dulse_core.math.linalg.rotation_vector;
 
-import dulse.math.linalg;
+import dulse_core.math.linalg;
 import std.math;
 
 struct RotationVector(Type)

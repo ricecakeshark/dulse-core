@@ -1,4 +1,4 @@
-module dulse.core.container.ring_buffer;
+module dulse_core.core.container.ring_buffer;
 
 import std.algorithm : reverse;
 

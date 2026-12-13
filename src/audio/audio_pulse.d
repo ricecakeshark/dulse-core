@@ -1,7 +1,7 @@
-module dulse.audio.audio_pulse;
+module dulse_core.audio.audio_pulse;
 
-import dulse.audio;
-import dulse.math.group;
+import dulse_core.audio;
+import dulse_core.math.group;
 import std.datetime;
 import std.math;
 

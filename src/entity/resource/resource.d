@@ -1,4 +1,4 @@
-module dulse.entity.resource.resource;
+module dulse_core.entity.resource.resource;
 
 class ResourceBox(Type) : IResourceBox
 {

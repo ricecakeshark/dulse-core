@@ -1,6 +1,6 @@
-module dulse.math.geometry.distance;
+module dulse_core.math.geometry.distance;
 
-import dulse.math;
+import dulse_core.math;
 import std.math;
 
 Type distance(Type)(

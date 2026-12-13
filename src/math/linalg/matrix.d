@@ -1,7 +1,7 @@
-module dulse.math.linalg.matrix;
+module dulse_core.math.linalg.matrix;
 
-import dulse.math.linalg;
-import dulse.math.linalg.multiply;
+import dulse_core.math.linalg;
+import dulse_core.math.linalg.multiply;
 
 import std.array : appender, Appender;
 import std.conv : text;

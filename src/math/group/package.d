@@ -1,3 +1,3 @@
-module dulse.math.group;
+module dulse_core.math.group;
 
-public import dulse.math.group.looped;
+public import dulse_core.math.group.looped;

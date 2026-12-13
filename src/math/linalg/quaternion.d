@@ -1,6 +1,6 @@
-module dulse.math.linalg.quaternion;
+module dulse_core.math.linalg.quaternion;
 
-import dulse.math.linalg;
+import dulse_core.math.linalg;
 import std.math : cos, isClose, pow, PI, sin, sqrt;
 import std.conv : text;
 

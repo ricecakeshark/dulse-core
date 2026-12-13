@@ -1,4 +1,4 @@
-module dulse.math.group.looped;
+module dulse_core.math.group.looped;
 
 import std.math;
 

@@ -1,6 +1,6 @@
-module dulse.core.core;
+module dulse_core.core.core;
 
-import dulse;
+import dulse_core;
 
 final class Core
 {

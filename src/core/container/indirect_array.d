@@ -1,4 +1,4 @@
-module dulse.core.container.indirect_array;
+module dulse_core.core.container.indirect_array;
 
 import std.algorithm : all, map, SwapStrategy;
 import algo = std.algorithm : remove, sort, uniq;

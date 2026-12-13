@@ -1,4 +1,4 @@
-module dulse.core.data;
+module dulse_core.core.data;
 
-public import dulse.core.data.version_;
-public import dulse.core.data.color;
+public import dulse_core.core.data.version_;
+public import dulse_core.core.data.color;

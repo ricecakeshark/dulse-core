@@ -1,4 +1,4 @@
-module dulse.core.container.box_table;
+module dulse_core.core.container.box_table;
 
 import std.array : array;
 import std.algorithm : any, canFind, count, filter, joiner, map, std_remove = remove, sum, SwapStrategy;

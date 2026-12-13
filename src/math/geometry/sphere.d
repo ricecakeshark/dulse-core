@@ -1,6 +1,6 @@
-module dulse.math.geometry.sphere;
+module dulse_core.math.geometry.sphere;
 
-import dulse.math;
+import dulse_core.math;
 
 struct Sphere
 {

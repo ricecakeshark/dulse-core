@@ -1,6 +1,6 @@
-module dulse.math.transform.scaling;
+module dulse_core.math.transform.scaling;
 
-import dulse.math.linalg;
+import dulse_core.math.linalg;
 
 Matrix!(
 	Size + ((Homogeneous) ? 1 : 0),

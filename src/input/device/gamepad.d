@@ -1,4 +1,4 @@
-module dulse.input.device.gamepad;
+module dulse_core.input.device.gamepad;
 
 enum GamepadButton
 {

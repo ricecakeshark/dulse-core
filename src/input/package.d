@@ -1,6 +1,6 @@
-module dulse.input;
+module dulse_core.input;
 
-public import dulse.input.action;
-public import dulse.input.device;
-public import dulse.input.event;
-public import dulse.input.state;
+public import dulse_core.input.action;
+public import dulse_core.input.device;
+public import dulse_core.input.event;
+public import dulse_core.input.state;

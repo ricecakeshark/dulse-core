@@ -1,6 +1,6 @@
-module dulse.console.ansi;
+module dulse_core.console.ansi;
 
-import dulse.core.data;
+import dulse_core.core.data;
 import std.algorithm : map;
 import std.array : array, join;
 import std.conv : to, text;

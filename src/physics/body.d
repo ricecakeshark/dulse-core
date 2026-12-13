@@ -1,6 +1,6 @@
-module dulse.physics.body;
+module dulse_core.physics.body;
 
-import dulse.math;
+import dulse_core.math;
 import std.sumtype;
 
 alias Shape = SumType!(Sphere, AxisBox);

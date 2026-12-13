@@ -1,6 +1,6 @@
-module dulse.entity.entity.entity_store;
+module dulse_core.entity.entity.entity_store;
 
-import dulse.entity.entity;
+import dulse_core.entity.entity;
 import std.algorithm : all, any, canFind, countUntil, swapAt;
 import std.exception : enforce;
 

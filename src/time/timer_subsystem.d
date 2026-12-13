@@ -1,7 +1,7 @@
-module dulse.time.time_subsystem;
+module dulse_core.time.time_subsystem;
 
-import dulse.subsystem;
-import dulse.time;
+import dulse_core.subsystem;
+import dulse_core.time;
 import std.datetime : Duration;
 import core.thread;
 

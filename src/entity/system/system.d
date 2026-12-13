@@ -1,6 +1,6 @@
-module dulse.entity.system.system;
+module dulse_core.entity.system.system;
 
-import dulse.entity;
+import dulse_core.entity;
 
 interface IObjectSystem
 {

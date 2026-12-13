@@ -1,4 +1,4 @@
-module dulse.core.meta.type;
+module dulse_core.core.meta.type;
 
 import std.meta;
 import std.traits : isType;

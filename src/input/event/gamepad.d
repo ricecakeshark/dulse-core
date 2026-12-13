@@ -1,7 +1,7 @@
-module dulse.input.event.gamepad;
+module dulse_core.input.event.gamepad;
 
-import dulse.input.device;
-import dulse.math.linalg.vector;
+import dulse_core.input.device;
+import dulse_core.math.linalg.vector;
 import std.sumtype;
 
 struct GamepadEvent

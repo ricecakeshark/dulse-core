@@ -1,4 +1,4 @@
-module dulse.entity.resource;
+module dulse_core.entity.resource;
 
-public import dulse.entity.resource.resource;
-public import dulse.entity.resource.resource_store;
+public import dulse_core.entity.resource.resource;
+public import dulse_core.entity.resource.resource_store;

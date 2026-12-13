@@ -1,7 +1,7 @@
-module dulse.input.state.text;
+module dulse_core.input.state.text;
 
-import dulse.input.event.event;
-import dulse.input.event.text;
+import dulse_core.input.event.event;
+import dulse_core.input.event.text;
 
 struct InputTextState
 {

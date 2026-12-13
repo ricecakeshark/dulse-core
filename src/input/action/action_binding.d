@@ -1,8 +1,8 @@
-module dulse.input.action.action_binding;
+module dulse_core.input.action.action_binding;
 
-import dulse.input;
-import dulse.core.container;
-import dulse.math.linalg.vector;
+import dulse_core.input;
+import dulse_core.core.container;
+import dulse_core.math.linalg.vector;
 
 alias StateTable = TypedTable!(ActionState!Vec1, ActionState!Vec2);
 alias Handler = void delegate(in InputState state_list, ref StateTable);

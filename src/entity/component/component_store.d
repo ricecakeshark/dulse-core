@@ -1,6 +1,6 @@
-module dulse.entity.component.component_store;
+module dulse_core.entity.component.component_store;
 
-import dulse.entity;
+import dulse_core.entity;
 import std.algorithm : countUntil, swapAt;
 import std.exception : enforce;
 import std.typecons : Nullable;

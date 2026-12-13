@@ -1,6 +1,6 @@
-module source.dulse.math.algebra.expression;
+module source.dulse_core.math.algebra.expression;
 
-import dulse.math.algebra;
+import dulse_core.math.algebra;
 import std.regex;
 import std.stdio;
 import std.sumtype;

@@ -1,7 +1,7 @@
-module dulse.file.archive;
+module dulse_core.file.archive;
 
-import dulse.core.container : MonoPool;
-import dulse.file;
+import dulse_core.core.container : MonoPool;
+import dulse_core.file;
 import std.zip;
 
 struct Archive

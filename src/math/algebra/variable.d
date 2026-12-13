@@ -1,4 +1,4 @@
-module dulse.math.algebra.variable;
+module dulse_core.math.algebra.variable;
 
 import std.math : NaN;
 

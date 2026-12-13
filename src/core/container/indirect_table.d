@@ -1,6 +1,6 @@
 module core.container.indirect_table;
 
-import dulse.core.container.indirect_array;
+import dulse_core.core.container.indirect_array;
 import std.meta : staticMap;
 import std.typecons : Tuple, Nullable;
 

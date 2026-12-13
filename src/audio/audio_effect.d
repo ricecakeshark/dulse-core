@@ -1,6 +1,6 @@
-module dulse.audio.audio_effect;
+module dulse_core.audio.audio_effect;
 
-import dulse.audio;
+import dulse_core.audio;
 
 // pre effect
 

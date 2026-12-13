@@ -1,3 +1,3 @@
-module dulse.console;
+module dulse_core.console;
 
-public import dulse.console.ansi;
+public import dulse_core.console.ansi;

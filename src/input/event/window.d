@@ -1,4 +1,4 @@
-module dulse.input.event.window;
+module dulse_core.input.event.window;
 
 import std.sumtype;
 

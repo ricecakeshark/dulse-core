@@ -1,6 +1,6 @@
-module dulse.input.event.keyboard;
+module dulse_core.input.event.keyboard;
 
-import dulse.input.device;
+import dulse_core.input.device;
 import std.sumtype;
 import core.time : MonoTime;
 

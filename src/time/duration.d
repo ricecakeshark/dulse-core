@@ -1,4 +1,4 @@
-module source.dulse.time.duration;
+module source.dulse_core.time.duration;
 
 import core.time : Duration;
 import std.typecons : Nullable, nullable;

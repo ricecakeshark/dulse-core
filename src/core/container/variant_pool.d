@@ -1,6 +1,6 @@
-module dulse.core.container.variant_pool;
+module dulse_core.core.container.variant_pool;
 
-import dulse.core.container.pool;
+import dulse_core.core.container.pool;
 import std.array : array;
 import std.algorithm : any, filter, map;
 import std.sumtype;

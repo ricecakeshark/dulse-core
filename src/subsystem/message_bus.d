@@ -1,6 +1,6 @@
-module dulse.subsystem.message_bus;
+module dulse_core.subsystem.message_bus;
 
-import dulse.core.container;
+import dulse_core.core.container;
 
 class MessageBus
 {

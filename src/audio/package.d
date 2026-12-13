@@ -1,8 +1,8 @@
-module dulse.audio;
+module dulse_core.audio;
 
-public import dulse.audio.audio_desc;
-public import dulse.audio.audio_effect;
-public import dulse.audio.audio_fragment;
-public import dulse.audio.audio_source;
-public import dulse.audio.audio_mixer;
-public import dulse.audio.audio_pulse;
+public import dulse_core.audio.audio_desc;
+public import dulse_core.audio.audio_effect;
+public import dulse_core.audio.audio_fragment;
+public import dulse_core.audio.audio_source;
+public import dulse_core.audio.audio_mixer;
+public import dulse_core.audio.audio_pulse;

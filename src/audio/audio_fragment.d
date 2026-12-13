@@ -1,6 +1,6 @@
-module dulse.audio.audio_fragment;
+module dulse_core.audio.audio_fragment;
 
-import dulse.audio;
+import dulse_core.audio;
 
 struct AudioFragment
 {

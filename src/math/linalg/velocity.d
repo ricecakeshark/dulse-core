@@ -1,6 +1,6 @@
-module src.dulse.math.linalg.velocity;
+module src.dulse_core.math.linalg.velocity;
 
-import dulse.math.linalg;
+import dulse_core.math.linalg;
 import core.time;
 
 alias Vel = Velocity;

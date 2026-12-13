@@ -1,6 +1,6 @@
-module dulse.math.transform.translation;
+module dulse_core.math.transform.translation;
 
-import dulse.math.linalg;
+import dulse_core.math.linalg;
 
 Matrix!(Size + 1, Size + 1, Type) matrix_translate(
 	bool RowMajor = true,

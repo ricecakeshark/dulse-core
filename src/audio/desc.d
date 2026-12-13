@@ -1,4 +1,4 @@
-module dulse.audio.desc;
+module dulse_core.audio.desc;
 
 struct AudioSpec
 {

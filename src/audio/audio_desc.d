@@ -1,4 +1,4 @@
-module dulse.audio.audio_desc;
+module dulse_core.audio.audio_desc;
 
 import std.math;
 

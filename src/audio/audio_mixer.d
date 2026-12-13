@@ -1,6 +1,6 @@
-module dulse.audio.audio_mixer;
+module dulse_core.audio.audio_mixer;
 
-import dulse.audio;
+import dulse_core.audio;
 import std.array;
 import std.algorithm;
 

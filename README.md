@@ -1,11 +1,11 @@
-# Dulse
+# Dulse-core
 
 ## Overview
 
-Dulse (dulse-core) aims to be general-purpose software engine.
+Dulse-core aims to be general-purpose software library.
 
 * Console (ANSI) 
-* Core ( Container(RingBuffer, TypeTable))
+* Core ( Container(RingBuffer, AliasList))
 * Logger (logger)
 * Math (Vector, Matrix, Quaternion)
 * Object (entity, component, system, resource)
@@ -20,19 +20,19 @@ Mozilla Public License Version 2.0
 
 dub.sdl
 ```SDL
-dependency "dulse" version=">=0.0.0"
+dependency "dulse-core" version="~>0.2"
 ```
 
 dub.json
 ```JSON
 "dependencies":{
-	"dulse":">=0.0.0"
+	"dulse-core":"~>0.2"
 }
 ```
 
 import in D
 ```Dlang
-import dulse;
+import dulse_core;
 ```
 
 ## Copyright

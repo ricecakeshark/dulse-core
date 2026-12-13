@@ -1,5 +1,5 @@
-module dulse.logger;
+module dulse_core.logger;
 
-public import dulse.logger.logger_desc;
-public import dulse.logger.logger_subsystem;
-public import dulse.logger.logger;
+public import dulse_core.logger.logger_desc;
+public import dulse_core.logger.logger_subsystem;
+public import dulse_core.logger.logger;

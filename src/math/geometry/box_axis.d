@@ -1,6 +1,6 @@
-module dulse.math.geometry.box_axis;
+module dulse_core.math.geometry.box_axis;
 
-import dulse.math.linalg;
+import dulse_core.math.linalg;
 
 struct AxisBox
 {

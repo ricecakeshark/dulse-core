@@ -1,6 +1,6 @@
-module dulse.math.linalg.multiply;
+module dulse_core.math.linalg.multiply;
 
-import dulse.math.linalg;
+import dulse_core.math.linalg;
 
 public:
 Vector!(Row, Type) multiply(

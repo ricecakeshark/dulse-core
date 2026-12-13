@@ -1,4 +1,4 @@
-module dulse.core.container.pool;
+module dulse_core.core.container.pool;
 
 interface Pool(This, TItem)
 {

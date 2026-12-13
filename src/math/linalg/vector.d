@@ -1,6 +1,6 @@
-module dulse.math.linalg.vector;
+module dulse_core.math.linalg.vector;
 
-import dulse.math.linalg;
+import dulse_core.math.linalg;
 
 import std.algorithm : all, any, map, sum;
 import std.array : staticArray;

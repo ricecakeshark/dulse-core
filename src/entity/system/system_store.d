@@ -1,7 +1,7 @@
-module dulse.entity.system.system_store;
+module dulse_core.entity.system.system_store;
 
-import dulse.entity;
-import dulse.core.container : InterfacedPool;
+import dulse_core.entity;
+import dulse_core.core.container : InterfacedPool;
 import std.exception : enforce;
 import std.meta;
 

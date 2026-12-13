@@ -1,9 +1,9 @@
-module dulse.input.state.mouse;
+module dulse_core.input.state.mouse;
 
-import dulse.input.event.event;
-import dulse.input.event.mouse;
-import dulse.input.device.mouse;
-import dulse.math : Vector;
+import dulse_core.input.event.event;
+import dulse_core.input.event.mouse;
+import dulse_core.input.device.mouse;
+import dulse_core.math : Vector;
 
 struct MouseState
 {

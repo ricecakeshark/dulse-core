@@ -1,6 +1,6 @@
-module dulse.entity.component.component_storage;
+module dulse_core.entity.component.component_storage;
 
-import dulse.entity;
+import dulse_core.entity;
 import std.exception : enforce;
 import std.meta : staticMap;
 

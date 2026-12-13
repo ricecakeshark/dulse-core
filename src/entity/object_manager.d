@@ -1,6 +1,6 @@
-module dulse.entity.object_manager;
+module dulse_core.entity.object_manager;
 
-import dulse.entity;
+import dulse_core.entity;
 import std.exception;
 
 import std.algorithm : remove;

@@ -1,3 +1,3 @@
-module dulse.graphics.loader;
+module dulse_core.graphics.loader;
 
-public import dulse.graphics.loader.loader_obj;
+public import dulse_core.graphics.loader.loader_obj;

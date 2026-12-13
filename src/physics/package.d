@@ -1,6 +1,6 @@
-module dulse.physics;
+module dulse_core.physics;
 
-public import dulse.physics.body;
-public import dulse.physics.detect_collision;
-public import dulse.physics.manifold;
-public import dulse.physics.resolve_collision;
+public import dulse_core.physics.body;
+public import dulse_core.physics.detect_collision;
+public import dulse_core.physics.manifold;
+public import dulse_core.physics.resolve_collision;

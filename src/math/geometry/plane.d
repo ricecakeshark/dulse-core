@@ -1,6 +1,6 @@
-module dulse.math.geometry.plane;
+module dulse_core.math.geometry.plane;
 
-import dulse.math.linalg;
+import dulse_core.math.linalg;
 
 struct Plane
 {

@@ -1,4 +1,4 @@
-module dulse.entity.entity.entity;
+module dulse_core.entity.entity.entity;
 
 struct Entity
 {

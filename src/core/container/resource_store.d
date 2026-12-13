@@ -1,6 +1,6 @@
-module dulse.core.container.resource_store;
+module dulse_core.core.container.resource_store;
 
-import dulse.core.container.typed_table;
+import dulse_core.core.container.typed_table;
 import std.meta : NoDuplicates, Reverse;
 
 class ResourceStore(ResourceType...)

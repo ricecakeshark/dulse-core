@@ -1,8 +1,8 @@
-module dulse.logger.logger;
+module dulse_core.logger.logger;
 
-import dulse.core;
-import dulse.logger;
-import dulse.console;
+import dulse_core.core;
+import dulse_core.logger;
+import dulse_core.console;
 import std.datetime;
 import std.format : format;
 import std.stdio;

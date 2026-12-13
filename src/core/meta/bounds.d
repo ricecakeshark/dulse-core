@@ -1,4 +1,4 @@
-module dulse.core.meta.bounds;
+module dulse_core.core.meta.bounds;
 
 size_t[] bounds(TypeList...)()
 {

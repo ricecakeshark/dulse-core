@@ -1,6 +1,6 @@
-module dulse.math.algebra.power;
+module dulse_core.math.algebra.power;
 
-import dulse.math.algebra;
+import dulse_core.math.algebra;
 import std.math : pow;
 import std.conv : to;
 

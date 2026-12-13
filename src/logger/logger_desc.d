@@ -1,4 +1,4 @@
-module dulse.logger.logger_desc;
+module dulse_core.logger.logger_desc;
 
 enum LogLevel
 {

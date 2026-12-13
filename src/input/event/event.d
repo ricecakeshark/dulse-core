@@ -1,7 +1,7 @@
-module dulse.input.event.event;
+module dulse_core.input.event.event;
 
-import dulse.input;
-import dulse.math.linalg.vector;
+import dulse_core.input;
+import dulse_core.math.linalg.vector;
 import std.sumtype;
 import std.typecons : tuple, Tuple;
 import core.time : MonoTime;

@@ -1,6 +1,6 @@
-module dulse.time.time_measure;
+module dulse_core.time.time_measure;
 
-import dulse.time;
+import dulse_core.time;
 import std.datetime;
 import std.typecons : Nullable, nullable;
 

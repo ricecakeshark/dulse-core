@@ -1,6 +1,6 @@
-module dulse.physics.manifold;
+module dulse_core.physics.manifold;
 
-import dulse.math;
+import dulse_core.math;
 
 struct CollideManifold
 {

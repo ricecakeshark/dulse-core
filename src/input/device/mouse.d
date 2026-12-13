@@ -1,4 +1,4 @@
-module dulse.input.device.mouse;
+module dulse_core.input.device.mouse;
 
 enum MouseButton
 {

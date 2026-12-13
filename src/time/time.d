@@ -1,4 +1,4 @@
-module dulse.time.time;
+module dulse_core.time.time;
 
 import std.datetime;
 //import std.datetime.systime : Clock, Duration, SysTime;

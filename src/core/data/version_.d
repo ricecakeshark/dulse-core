@@ -1,4 +1,4 @@
-module dulse.core.data.version_;
+module dulse_core.core.data.version_;
 
 import std.format : format;
 

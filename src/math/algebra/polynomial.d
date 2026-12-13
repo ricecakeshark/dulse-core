@@ -1,6 +1,6 @@
-module dulse.math.algebra.polynomial;
+module dulse_core.math.algebra.polynomial;
 
-import dulse.math.algebra;
+import dulse_core.math.algebra;
 import std.algorithm : sort;
 import std.array : Appender, appender;
 

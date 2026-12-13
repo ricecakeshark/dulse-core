@@ -1,7 +1,7 @@
-module dulse.graphics.resource.vertex;
+module dulse_core.graphics.resource.vertex;
 
-import dulse.core.data.color;
-import dulse.math.linalg.vector;
+import dulse_core.core.data.color;
+import dulse_core.math.linalg.vector;
 
 struct Vertex(Pos, Col)
 {

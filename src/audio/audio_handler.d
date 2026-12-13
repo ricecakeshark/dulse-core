@@ -1,6 +1,6 @@
-module dulse.audio.audio_handler;
+module dulse_core.audio.audio_handler;
 
-import dulse.audio;
+import dulse_core.audio;
 
 /+class AudioHandler : AudioSource
 {

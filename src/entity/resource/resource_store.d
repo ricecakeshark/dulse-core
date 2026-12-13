@@ -1,6 +1,6 @@
-module dulse.entity.resource.resource_store;
+module dulse_core.entity.resource.resource_store;
 
-import dulse.entity.resource;
+import dulse_core.entity.resource;
 import std.exception:enforce;
 
 class ResourceStore

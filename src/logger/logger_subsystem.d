@@ -1,8 +1,8 @@
-module dulse.logger.logger_subsystem;
+module dulse_core.logger.logger_subsystem;
 
-import dulse.core.core;
-import dulse.subsystem;
-import dulse.logger;
+import dulse_core.core.core;
+import dulse_core.subsystem;
+import dulse_core.logger;
 
 class LoggerSubsystem : Subsystem!LoggerSubsystem
 {

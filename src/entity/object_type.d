@@ -1,6 +1,6 @@
-module dulse.entity.object_type;
+module dulse_core.entity.object_type;
 
-import dulse.entity;
+import dulse_core.entity;
 import std.meta : allSatisfy, staticIndexOf, staticMap;
 import std.traits : InterfacesTuple;
 

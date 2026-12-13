@@ -1,6 +1,6 @@
-module dulse.core.meta.alias_list;
+module dulse_core.core.meta.alias_list;
 
-import dulse.core.meta;
+import dulse_core.core.meta;
 import std.meta;
 import std.traits;
 

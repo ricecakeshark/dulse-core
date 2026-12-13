@@ -1,6 +1,6 @@
-module dulse.math.algebra;
+module dulse_core.math.algebra;
 
-public import dulse.math.algebra.monomial;
-public import dulse.math.algebra.polynomial;
-public import dulse.math.algebra.power;
-public import dulse.math.algebra.variable;
+public import dulse_core.math.algebra.monomial;
+public import dulse_core.math.algebra.polynomial;
+public import dulse_core.math.algebra.power;
+public import dulse_core.math.algebra.variable;

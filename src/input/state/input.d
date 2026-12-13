@@ -1,6 +1,6 @@
-module dulse.input.state.input;
+module dulse_core.input.state.input;
 
-import dulse.input.state;
+import dulse_core.input.state;
 import std.typecons;
 
 //alias InputState = SumType!(KeyboardState, MouseState, GamepadState);

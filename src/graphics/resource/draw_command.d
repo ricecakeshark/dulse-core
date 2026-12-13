@@ -1,4 +1,4 @@
-module dulse.graphics.resource.draw_command;
+module dulse_core.graphics.resource.draw_command;
 
 struct DrawCommand
 {

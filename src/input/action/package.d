@@ -1,4 +1,4 @@
-module dulse.input.action;
+module dulse_core.input.action;
 
-public import dulse.input.action.action_binding;
-public import dulse.input.action.action_state;
+public import dulse_core.input.action.action_binding;
+public import dulse_core.input.action.action_state;

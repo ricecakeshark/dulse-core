@@ -1,7 +1,7 @@
-module dulse.physics.detect_collision;
+module dulse_core.physics.detect_collision;
 
-import dulse.math;
-import dulse.physics;
+import dulse_core.math;
+import dulse_core.physics;
 import std.exception;
 import std.math;
 

@@ -1,4 +1,4 @@
-module dulse.input.event.text;
+module dulse_core.input.event.text;
 
 struct TextEditingEvent
 {

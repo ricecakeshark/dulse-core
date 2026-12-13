@@ -1,6 +1,6 @@
-module dulse.entity.component.component;
+module dulse_core.entity.component.component;
 
-import dulse.entity;
+import dulse_core.entity;
 
 interface IComponentStore
 {

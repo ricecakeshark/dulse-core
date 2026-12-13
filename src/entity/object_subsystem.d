@@ -1,7 +1,7 @@
-module dulse.entity.object_subsystem;
+module dulse_core.entity.object_subsystem;
 
-import dulse.subsystem;
-import dulse.entity;
+import dulse_core.subsystem;
+import dulse_core.entity;
 
 class ObjectSubsystem : Subsystem!ObjectSubsystem
 {

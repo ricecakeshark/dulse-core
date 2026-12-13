@@ -1,9 +1,9 @@
-module dulse.graphics.loader.loader_obj;
+module dulse_core.graphics.loader.loader_obj;
 
-import dulse.core;
-import dulse.file;
-import dulse.graphics;
-import dulse.math;
+import dulse_core.core;
+import dulse_core.file;
+import dulse_core.graphics;
+import dulse_core.math;
 
 import std.algorithm : startsWith;
 import std.array : split;

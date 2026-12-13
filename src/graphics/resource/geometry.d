@@ -1,7 +1,7 @@
-module dulse.graphics.resource.geometry;
+module dulse_core.graphics.resource.geometry;
 
-import dulse.graphics.resource;
-import dulse.math.linalg.vector;
+import dulse_core.graphics.resource;
+import dulse_core.math.linalg.vector;
 
 import std.array : Appender;
 import std.algorithm : map, sum;
