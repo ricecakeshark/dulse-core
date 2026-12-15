@@ -1,9 +1,12 @@
 module dulse_core.input.event;
 
-public import dulse_core.input.event.core;
-public import dulse_core.input.event.event;
-public import dulse_core.input.event.gamepad;
-public import dulse_core.input.event.keyboard;
-public import dulse_core.input.event.mouse;
-public import dulse_core.input.event.text;
-public import dulse_core.input.event.window;
+public
+{
+	import dulse_core.input.event.core;
+	import dulse_core.input.event.event;
+	import dulse_core.input.event.gamepad;
+	import dulse_core.input.event.keyboard;
+	import dulse_core.input.event.mouse;
+	import dulse_core.input.event.text;
+	import dulse_core.input.event.window;
+}

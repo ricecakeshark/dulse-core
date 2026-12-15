@@ -1,14 +1,17 @@
 module dulse_core;
 
-public import dulse_core.audio;
-public import dulse_core.core;
-public import dulse_core.entity;
-public import dulse_core.file;
-public import dulse_core.graphics;
-public import dulse_core.input;
-public import dulse_core.logger;
-public import dulse_core.math;
+public
+{
+	import dulse_core.audio;
+	import dulse_core.core;
+	import dulse_core.entity;
+	import dulse_core.file;
+	import dulse_core.graphics;
+	import dulse_core.input;
+	import dulse_core.logger;
+	import dulse_core.math;
 
-public import dulse_core.physics;
-public import dulse_core.subsystem;
-public import dulse_core.time;
+	import dulse_core.physics;
+	import dulse_core.subsystem;
+	import dulse_core.time;
+}
