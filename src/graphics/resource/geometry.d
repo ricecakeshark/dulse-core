@@ -149,7 +149,7 @@ size_t offset_index(G : GfxGeometry!(V, I), V, I)(G[] geometry_list...) pure not
 
 unittest
 {
-	import dulse : Vector, ColorF;
+	import dulse_core : Vector, ColorF;
 
 	auto geometry = GfxGeometry!(Vector!(3), uint)([], []);
 	assert(__traits(isPOD, typeof(geometry)));

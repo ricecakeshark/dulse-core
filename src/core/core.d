@@ -1,6 +1,10 @@
 module dulse_core.core.core;
 
-import dulse_core;
+import dulse_core.logger : LoggerSubsystem;
+import dulse_core.entity : ObjectSubsystem;
+import dulse_core.subsystem;
+import dulse_core.time : TimerSubsystem;
+
 
 final class Core
 {
