@@ -10,6 +10,8 @@ import std.typecons : nullable, Nullable;
 
 static MurmurHash3!(128, 64) hasher_murmur;
 
+alias File = FileHandler;
+
 struct FileHandler
 {
 	protected string _path;
