@@ -1,6 +1,6 @@
-module dulse_core.file.archive;
+module dulse_core.io.archive.archive;
 
-import dulse_core.file.path;
+import dulse_core.io.filesystem.path;
 import std.exception : enforce;
 import std.file : exists, file_read = read, isFile;
 import std.zip;

@@ -1,4 +1,4 @@
-module dulse_core.file.path;
+module dulse_core.io.filesystem.path;
 
 import std.array : array, split;
 import std.exception : enforce;

@@ -1,4 +1,4 @@
-module dulse_core.file.file;
+module dulse_core.io.filesystem.file;
 
 import std.datetime : SysTime;
 import std.digest.murmurhash;

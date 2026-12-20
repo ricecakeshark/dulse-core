@@ -5,7 +5,7 @@ public
 	import dulse_core.audio;
 	import dulse_core.core;
 	import dulse_core.entity;
-	import dulse_core.file;
+	import dulse_core.io;
 	import dulse_core.graphics;
 	import dulse_core.input;
 	import dulse_core.logger;
