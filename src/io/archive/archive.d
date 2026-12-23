@@ -1,18 +1,24 @@
 module dulse_core.io.archive.archive;
 
 import dulse_core.io.filesystem.path;
+import std.array : assocArray;
+import std.algorithm : canFind, filter, startsWith;
 import std.exception : enforce;
 import std.file : exists, file_read = read, isFile;
+import std.path : extension;
+import std.string : assumeUTF;
 import std.zip;
 
 class Archive
 {
 	ZipArchive _handle;
+	string _path;
 
 	this(string path) @trusted
 	{
 		enforce(path.exists);
 		enforce(path.isFile);
+		this._path = path;
 		this._handle = new ZipArchive(file_read(path));
 		return;
 	}
@@ -21,6 +27,7 @@ class Archive
 	{
 		enforce(path.is_exsist);
 		enforce(path.is_file);
+		this._path = path;
 		this._handle = new ZipArchive(file_read(path.path));
 		return;
 	}
@@ -53,6 +60,16 @@ class Archive
 	@property ArchiveMember[string] directory() pure nothrow @nogc @safe
 	{
 		return this._handle.directory;
+	}
+
+	auto files(string partial_path, string[] extensions...) pure nothrow @safe
+	{
+		return this._handle
+			.directory
+			.byValue
+			.filter!(file => file.name.startsWith(partial_path))
+			.filter!(file => extensions.length == 0
+					|| extensions.canFind(file.name.extension));
 	}
 
 	@property string[] name() pure nothrow @safe
@@ -105,6 +122,26 @@ class Archive
 		return this._read(path.path);
 	}
 
+	char[] read_text(string path)
+	{
+		return this._read(path).assumeUTF();
+	}
+
+	void add(ArchiveMember am)
+	{
+		this._handle.addMember(am);
+		return;
+	}
+
+	typeof(this) build()
+	{
+		import std.file : write;
+
+		void[] built_data = this._handle.build();
+		write(this._path, built_data);
+		return this;
+	}
+
 protected:
 	size_t size_compressed() pure nothrow @nogc @safe
 	{
@@ -133,7 +170,7 @@ protected:
 
 	ubyte[] _read(string path)
 	{
-		enforce(this.contain(path));
+		enforce(this.contain(path), "cannot read path '" ~ path ~ "'");
 		if (this._handle.directory[path].expandedData.length == 0)
 		{
 			return this._handle.expand(this._handle.directory[path]);
