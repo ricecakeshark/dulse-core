@@ -97,17 +97,19 @@ class Archive
 		return this._handle !is null;
 	}
 
-	bool contain(string path) pure nothrow @nogc @safe
+	bool contain(scope string path) pure nothrow @nogc @safe
 	{
 		return (path in this._handle.directory) !is null;
 	}
 
-	ArchiveMember opIndex(string path)
+	ArchiveMember opIndex(string path) pure nothrow @nogc @safe
+	in (path in this._handle.directory)
 	{
 		return this._handle.directory[path];
 	}
 
-	ArchiveMember opIndex(Path path)
+	ArchiveMember opIndex(Path path) pure nothrow @nogc @safe
+	in (path.path in this._handle.directory)
 	{
 		return this._handle.directory[path.path];
 	}

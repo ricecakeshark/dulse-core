@@ -22,7 +22,7 @@ struct Path
 		assert(this._path.isValidPath);
 	}
 
-	@property string path() pure nothrow @nogc @safe
+	@property string path() return scope pure nothrow @nogc @safe
 	{
 		return this._path;
 	}
