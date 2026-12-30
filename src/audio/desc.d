@@ -10,7 +10,7 @@ struct AudioSpec
 
 enum AudioFormat
 {
-	unknown = 0,
+	unknown = 0u,
 	u8,
 	s8,
 	s16le,

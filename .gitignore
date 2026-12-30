@@ -1,5 +1,8 @@
 
 build/
+lib/
+dll/
+external/
 
 .dub/
 dub.selections.json

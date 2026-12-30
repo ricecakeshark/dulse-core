@@ -11,5 +11,3 @@ importPaths "src"
 
 dflags "-preview=in" "-preview=dip1000" "-check=nullderef=safeonly"
 dflags "-preview=safer"
-
-cImportPaths "$VULKAN_SDK\\Include"

@@ -21,7 +21,7 @@ struct Directory
 	do
 	{
 		this._path = path;
-		renew_property();
+		this.get_time();
 		return;
 	}
 
@@ -32,11 +32,13 @@ struct Directory
 
 	@property SysTime time_accesded()
 	{
+		this.get_time();
 		return this._time_accessed;
 	}
 
 	@property SysTime time_modified()
 	{
+		this.get_time();
 		return this._time_modified;
 	}
 
@@ -55,7 +57,7 @@ struct Directory
 	}
 
 protected:
-	void renew_property()
+	void get_time()
 	{
 		getTimes(
 			this._path,
