@@ -47,7 +47,8 @@ final class EntityStore
 		return entity_list.any!(entity => this.has(entity));
 	}
 
-	typeof(this) create(TypeSeq...)(TypeSeq out_entity_list) pure nothrow @safe
+	typeof(this) create(TypeSeq...)(ref TypeSeq out_entity_list) pure nothrow @safe
+			if (TypeSeq.length >= 2)
 	{
 		foreach (ref out_entity; out_entity_list)
 		{
@@ -56,20 +57,18 @@ final class EntityStore
 		return this;
 	}
 
-	typeof(this) create(Entity[] out_entity_list...) pure nothrow @safe
+	typeof(this) create(scope Entity[] entity_list) pure nothrow @safe
 	{
-		foreach (ref out_entity; out_entity_list)
+		foreach (ref _entity; entity_list)
 		{
-			this.create(out_entity);
+			this.create(_entity);
 		}
 		return this;
 	}
 
-	typeof(this) create(out Entity out_entity) pure nothrow @safe
+	typeof(this) create(ref Entity entity) pure nothrow @safe
 	{
-		Entity entity;
 		entity = Entity(cast(uint) this.next_id);
-		out_entity = entity;
 		// internal
 		this.entity_list ~= entity;
 		next_id += 1;

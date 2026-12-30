@@ -1,17 +1,17 @@
 module dulse_core.entity.object_manager;
 
 import dulse_core.entity;
-import std.exception;
 
-import std.algorithm : remove;
+import std.algorithm : filter, remove;
+import std.array : array;
 import std.conv : to;
+import std.exception : enforce;
 import std.meta : allSatisfy;
 
 class ObjectManager
 {
 	protected EntityStore entity_store;
 	protected ComponentStorage component_storage;
-	//IObjectSystem[] system_list;
 	protected SystemStore system_store;
 	protected ResourceStore resource_store;
 
@@ -35,9 +35,9 @@ class ObjectManager
 		return this.entity_store;
 	}
 
-	typeof(this) create(Entity[] out_entity_list...) pure nothrow @safe
+	typeof(this) create(TypeSeq...)(ref TypeSeq entity_list) pure nothrow @safe
 	{
-		this.entity_store.create(out_entity_list);
+		this.entity_store.create(entity_list);
 		return this;
 	}
 
@@ -47,6 +47,13 @@ class ObjectManager
 		// later
 		this.component_storage.detach(entity_list);
 		return this;
+	}
+
+	Entity[] query(ComponentList...)()
+	{
+		return this.entity_store.list
+			.filter!(e => this.component_storage.has!(ComponentList)(e))
+			.array();
 	}
 	// Component
 	@property ref ComponentStorage component() pure nothrow @nogc @safe
@@ -75,12 +82,12 @@ class ObjectManager
 
 	ref Component get(Component)(Entity entity) pure @safe
 	{
-		enofrce(this.entity_store.has(entity));
+		enforce(this.entity_store.has(entity));
 		return this.component_storage.get!Component(entity);
 	}
 
 	typeof(this) append_component(ComponentTypeList...)()
-	if (allSatisfy!(isStructType, ComponentTypeList))
+			if (allSatisfy!(isStructType, ComponentTypeList))
 	{
 		this.component_storage.append!ComponentTypeList();
 		return this;
@@ -113,14 +120,14 @@ class ObjectManager
 	}
 
 	typeof(this) register(SystemTypeList...)() @safe
-	if (allSatisfy!(isSystemType, SystemTypeList))
+			if (allSatisfy!(isSystemType, SystemTypeList))
 	{
 		this.system_store.register!SystemTypeList();
 		return this;
 	}
 
 	typeof(this) remove(SystemTypeList...)() @nogc @safe
-	if (allSatisfy!(isSystemType, SystemTypeList))
+			if (allSatisfy!(isSystemType, SystemTypeList))
 	{
 		this.system_store.remove!SystemTypeList();
 		return this;

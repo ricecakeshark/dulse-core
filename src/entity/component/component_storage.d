@@ -27,6 +27,18 @@ class ComponentStorage
 		return true;
 	}
 
+	bool has(ComponentList...)(Entity entity) pure nothrow @nogc @safe
+	{
+		foreach (Component; ComponentList)
+		{
+			if (this.has!(Component)(entity) == false)
+			{
+				return false;
+			}
+		}
+		return true;
+	}
+
 	bool has(Component)(Entity entity) pure nothrow @nogc @safe
 	{
 		if ((typeid(Component) in this.component_store_list) is null)
@@ -46,7 +58,7 @@ class ComponentStorage
 
 	ref Component get(Component)(Entity entity) pure @safe
 	{
-		enforce(typeid(Component) in this.component_store_list);
+		enforce((typeid(Component) in this.component_store_list) !is null);
 		return (cast(ComponentStore!Component) this.component_store_list[typeid(Component)])
 			.get(entity);
 	}
@@ -68,8 +80,7 @@ class ComponentStorage
 		return this;
 	}
 	// register Component
-	typeof(this) append(Component)() pure nothrow @safe
-	if (is(Component == struct))
+	typeof(this) append(Component)() pure nothrow @safe if (is(Component == struct))
 	{
 		component_store_list[typeid(Component)] = new ComponentStore!Component();
 		return this;
@@ -95,8 +106,10 @@ class ComponentStorage
 		enforce(typeid(Component) in this.component_store_list, "the component is not had by component storage.");
 		this.component_store_list[typeid(Component)]
 			.attach(entity_list);
+
 		/+(cast(ComponentStore!Component) this.component_store_list[typeid(Component)])
-			.attach(entity_list);+/
+			.attach(entity_list);
+		+/
 		return this;
 	}
 	// attach with components
@@ -104,9 +117,7 @@ class ComponentStorage
 	{
 		foreach (Component; ComponentList)
 		{
-			enforce(typeid(Component) in this.component_store_list);
-			this.component_store_list[typeid(Component)]
-				.attach(entity_list);
+			this.attach!(Component)(entity_list);
 		}
 		return this;
 	}
