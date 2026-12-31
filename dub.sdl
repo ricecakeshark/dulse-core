@@ -7,7 +7,6 @@ license "MPL-2.0"
 targetType "sourceLibrary"
 targetName "dulse_core"
 targetPath "build"
-importPaths "src"
 
 dflags "-preview=in" "-preview=dip1000" "-check=nullderef=safeonly"
 dflags "-preview=safer"
