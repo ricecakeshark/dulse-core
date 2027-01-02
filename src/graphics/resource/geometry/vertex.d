@@ -1,4 +1,4 @@
-module dulse_core.graphics.resource.vertex;
+module dulse_core.graphics.resource.geometry.vertex;
 
 import dulse_core.core.data.color;
 import dulse_core.math.linalg.vector;

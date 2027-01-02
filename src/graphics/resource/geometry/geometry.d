@@ -1,111 +1,10 @@
-module dulse_core.graphics.resource.geometry;
+module dulse_core.graphics.resource.geometry.geometry;
 
 import dulse_core.graphics.resource;
 import dulse_core.math.linalg.vector;
 
 import std.array : Appender;
 import std.algorithm : map, sum;
-
-class GeometryStore
-{
-	//IGeometryPool[] pool_list;
-	//size_t[TypeInfo] index_map;
-	IGeometryPool[TypeInfo] pool_map;
-
-	size_t count()
-	{
-		return pool_map.byValue
-			.map!(pool => pool.count)
-			.sum();
-	}
-
-	GeometryBinding get_binding(GeometryHandle handle)
-	{
-		return handle.pool
-			.get_binding(handle.geometry_index);
-	}
-
-	GeometryHandle add(G : GfxGeometry!(V, I), V, I)(G geometry)
-	{
-		alias Pool = GeometryPool!(V, I);
-		Pool pool;
-		if (auto _ref = typeid(Pool) in this.pool_map)
-		{
-			pool = cast(Pool)*_ref;
-			assert(pool !is null);
-
-			return GeometryHandle(
-				*_ref, pool.add(geometry),
-			);
-
-		}
-		else
-		{
-			pool = new Pool();
-			pool_map[typeid(Pool)] = pool;
-		}
-		return GeometryHandle(pool, pool.add(geometry));
-	}
-}
-
-interface IGeometryPool
-{
-	@property size_t count() const pure nothrow @nogc @safe;
-	GeometryBinding get_binding(uint);
-}
-
-class GeometryPool(V, I = uint) : IGeometryPool
-{
-	alias G = GfxGeometry!(V, I);
-	G[] geometry_list;
-
-	@property override size_t count() const pure nothrow @nogc @safe
-	{
-		return this.geometry_list.length;
-	}
-
-	override GeometryBinding get_binding(uint index)
-	{
-		return this.geometry_list[index].get_binding();
-	}
-
-	ref G get(uint index)
-	{
-		return this.geometry_list[index];
-	}
-
-	uint add(G geometry)
-	{
-		this.geometry_list ~= geometry;
-		return cast(uint) this.geometry_list.length - 1u;
-	}
-
-}
-
-struct GeometryHandle
-{
-	//uint pool_index;
-	IGeometryPool pool;
-	uint geometry_index;
-
-	GeometryBinding get_binding()
-	{
-		return pool.get_binding(geometry_index);
-	}
-
-}
-
-GeometryBinding get_binding(G : GfxGeometry!(V, I,), V, I)(G geometry)
-{
-	return GeometryBinding(
-		cast(const(void)[]) geometry._vertex_list,
-		cast(const(void)[]) geometry._index_list,
-		V.sizeof,
-		geometry._vertex_list.length,
-		I.sizeof,
-		geometry._index_list.length,
-	);
-}
 
 struct GfxGeometry(V, I)
 {
@@ -201,6 +100,19 @@ struct GfxGeometry(V, I)
 		return this;
 	}
 }
+
+GeometryBinding get_binding(G : GfxGeometry!(V, I,), V, I)(G geometry)
+{
+	return GeometryBinding(
+		cast(const(void)[]) geometry._vertex_list,
+		cast(const(void)[]) geometry._index_list,
+		V.sizeof,
+		geometry._vertex_list.length,
+		I.sizeof,
+		geometry._index_list.length,
+	);
+}
+
 // GfxGeometry(V, I)[] funcition
 // size
 size_t size(G : GfxGeometry!(V, I), V, I)(G[] geometry_list...) pure nothrow @nogc @safe

@@ -1,4 +1,4 @@
-module dulse_core.graphics.resource.geoemtry_binding;
+module dulse_core.graphics.resource.geometry.geometry_binding;
 
 struct GeometryBinding
 {

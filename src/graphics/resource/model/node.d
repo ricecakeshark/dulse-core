@@ -1,4 +1,4 @@
-module dulse_core.graphics.resource.node;
+module dulse_core.graphics.resource.model.node;
 
 import dulse_core.math.linalg;
 
